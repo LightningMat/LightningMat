@@ -1,55 +1,24 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Lightning — integración de hardware y software" width="100%">
-</p>
+<a href="https://lightningmat.github.io/LightningMat/"><img src="./assets/banner.svg" alt="Lightning · Abrir el portafolio interactivo" width="100%"></a>
 
-<p align="center">
-  <a href="#sobre-mí">Sobre mí</a> &nbsp; / &nbsp;
-  <a href="#proyectos-destacados">Proyectos</a> &nbsp; / &nbsp;
-  <a href="#tecnología-en-mis-proyectos">Tecnología</a>
-</p>
+<p align="center"><strong><a href="https://lightningmat.github.io/LightningMat/">ENTRAR AL PORTAFOLIO</a></strong> &nbsp; / &nbsp; <a href="#proyectos-destacados">PROYECTOS</a> &nbsp; / &nbsp; <a href="#sobre-mí">SOBRE MÍ</a></p>
 
 ## Sobre mí
 
-Soy **Lightning**, **LightningMat** en GitHub. Participo en proyectos académicos de la **Universidad Peruana Cayetano Heredia**, integrando hardware y software para el monitoreo ambiental.
-
-Me interesan el desarrollo de software, las redes y la computación en la nube. Busco oportunidades laborales en tecnología en **Lima, Perú**.
+Soy **Lightning**. Participo en proyectos académicos de la **Universidad Peruana Cayetano Heredia**, integrando hardware y software. Me interesan las aplicaciones web, las redes y la nube. Busco oportunidades en tecnología en **Lima, Perú**.
 
 ## Proyectos destacados
 
-### 01 / YakuToring · Software y datos
-
-Plataforma de monitoreo acuático con interfaz web, recepción de sensores y análisis experimental de oxígeno disuelto.
-
-**Mi aporte visible:** [PR #7 — integración de CatBoost de laboratorio, comparación física y agente local](https://github.com/Marco404-Dev/YakuToring/pull/7). Propuesta de integración presentada desde mi cuenta; su estado de revisión puede consultarse en el enlace.
-
-[Explorar el código →](https://github.com/Marco404-Dev/YakuToring)
-
-### 02 / ManglarLab · Hardware + software
-
-Prototipo académico de monitoreo de agua con ESP32, sensores, panel web y conexión con MIT App Inventor.
-
-**Mi rol en el equipo:** integración de hardware y software. El repositorio reúne firmware Arduino/C++, electrónica y diseños mecánicos.
-
-[Ver el proyecto →](https://github.com/LightningMat/Grupo6_FDD) &nbsp; · &nbsp; [Ir al firmware →](https://github.com/LightningMat/Grupo6_FDD/blob/main/Proyecto/M%C3%B3duloSotware/MANGLARLAB_arduino.ino)
-
-### 03 / YakuToring · Proyecto Integrador
-
-Documentación del Equipo 09: arquitectura de sensores y LoRa, metodología, modelos experimentales y evidencias del prototipo.
-
-**Mi rol en el equipo:** integración de hardware y software. Este repositorio complementa el código de YakuToring con el contexto académico y técnico.
-
-[Ver documentación y equipo →](https://github.com/Marco404-Dev/PI_Equipo_09)
-
-## Tecnología en mis proyectos
-
-| Área | Tecnologías presentes |
+| Proyecto | Qué encontrarás |
 |---|---|
-| Hardware y conectividad | ESP32 · Arduino/C++ · Sensores · Wi-Fi · LoRa |
-| Aplicaciones web | HTML · CSS · JavaScript · React · Node.js / Express |
-| Datos e integración | Python · CatBoost · SQLite · JSON · Comunicación serial |
+| **[YakuToring](https://github.com/Marco404-Dev/YakuToring)** | Monitoreo acuático, interfaz web y análisis experimental. [Mi aporte: PR #7](https://github.com/Marco404-Dev/YakuToring/pull/7). |
+| **[AlInstant / Alesar](https://github.com/LightningMat/AlInstant-Alesar)** | Ficha pública del proyecto académico de pedidos anticipados con Next.js. **Código privado.** |
+| **[ManglarLab](https://github.com/LightningMat/Grupo6_FDD)** | Prototipo ESP32, sensores y panel web. Mi rol: integración de hardware y software. |
+| **[Proyecto Integrador](https://github.com/Marco404-Dev/PI_Equipo_09)** | Arquitectura y documentación de YakuToring del Equipo 09. Mi rol: integración de hardware y software. |
 
-Los proyectos son colaborativos y académicos. Los enlaces permiten revisar el código, los roles y el alcance de cada aporte.
+<details><summary><strong>Tecnología en mis proyectos</strong></summary>
 
----
+ESP32 · Arduino/C++ · Wi-Fi · LoRa · HTML/CSS · JavaScript · React · Next.js · Node.js · Python · CatBoost · SQLite · JSON
 
-<p align="center"><strong>Conectar sensores. Construir software. Aprender con evidencia.</strong></p>
+Proyectos colaborativos y académicos. Los enlaces permiten revisar el alcance, los roles y los aportes.
+
+</details>
