@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">Benedict Quispe — LightningMat</title>
+<title id="title">Lightning — LightningMat</title>
 <desc id="desc">Integración de hardware y software. IoT, software y tecnología ambiental. Diseño geométrico azul y cian.</desc>
 <rect width="1200" height="340" fill="#071326"/>
 <path d="M620 0H1200V340H430Z" fill="#09377C"/>
@@ -7,8 +7,8 @@
 <path d="M1100 0H1200V340H910Z" fill="#34D8F2"/>
 <path d="M0 0H630L606 40H0Z" fill="#42D9F5"/>
 <text x="42" y="28" fill="#06182F" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="5">LIGHTNINGMAT / PORTFOLIO</text>
-<text x="42" y="131" fill="#FFF" font-family="Arial, sans-serif" font-size="67" font-weight="900" letter-spacing="-2">BENEDICT</text>
-<text x="42" y="202" fill="#FFF" font-family="Arial, sans-serif" font-size="67" font-weight="900" letter-spacing="-2">QUISPE</text>
+<text x="42" y="131" fill="#FFF" font-family="Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="-2">LIGHTNING</text>
+<text x="42" y="202" fill="#FFF" font-family="Arial, sans-serif" font-size="67" font-weight="900" letter-spacing="-2">PORTFOLIO</text>
 <path d="M42 224H432L416 231H42Z" fill="#42D9F5"/>
 <text x="43" y="266" fill="#B9EFFF" font-family="Arial, sans-serif" font-size="20">Integración de hardware y software</text>
 <text x="43" y="301" fill="#9DB5D4" font-family="Arial, sans-serif" font-size="15" letter-spacing="3">IoT · SOFTWARE · TECNOLOGÍA AMBIENTAL</text>
