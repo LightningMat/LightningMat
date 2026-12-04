@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Benedict Quispe — integración de hardware y software" width="100%">
+  <img src="./assets/banner.svg" alt="Lightning — integración de hardware y software" width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## Sobre mí
 
-Soy **Benedict Quispe**, **LightningMat** en GitHub. Participo en proyectos académicos de la **Universidad Peruana Cayetano Heredia**, integrando hardware y software para el monitoreo ambiental.
+Soy **Lightning**, **LightningMat** en GitHub. Participo en proyectos académicos de la **Universidad Peruana Cayetano Heredia**, integrando hardware y software para el monitoreo ambiental.
 
 Me interesan el desarrollo de software, las redes y la computación en la nube. Busco oportunidades laborales en tecnología en **Lima, Perú**.
 
