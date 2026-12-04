@@ -1,6 +1,6 @@
-<a href="https://lightningmat.github.io/LightningMat/"><img src="./assets/banner.svg" alt="Lightning · Abrir el portafolio interactivo" width="100%"></a>
+<a href="https://lightningmat.github.io/Lightning-Persona3/"><img src="./assets/banner.svg" alt="Lightning · Abrir el portafolio interactivo" width="100%"></a>
 
-<p align="center"><strong><a href="https://lightningmat.github.io/LightningMat/">ENTRAR AL PORTAFOLIO</a></strong> &nbsp; / &nbsp; <a href="#proyectos-destacados">PROYECTOS</a> &nbsp; / &nbsp; <a href="#sobre-mí">SOBRE MÍ</a></p>
+<p align="center"><strong><a href="https://lightningmat.github.io/Lightning-Persona3/">ENTRAR AL PORTAFOLIO</a></strong> &nbsp; / &nbsp; <a href="#proyectos-destacados">PROYECTOS</a> &nbsp; / &nbsp; <a href="#sobre-mí">SOBRE MÍ</a></p>
 
 ## Sobre mí
 
