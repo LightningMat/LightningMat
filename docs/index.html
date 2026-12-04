@@ -1,47 +1,8 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#022572">
-  <meta name="description" content="Lightning · Portafolio de software e IoT. Explora YakuToring, ManglarLab y AlInstant para Alesar.">
-  <title>Lightning | Portfolio</title>
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#menu">Ir al menú</a>
-  <div class="scene" aria-hidden="true">
-    <div class="scene-art"></div><div class="moon"></div>
-    <div class="horizon"></div><div class="water water-a"></div><div class="water water-b"></div>
-    <div class="bolt-halo"></div>
-    <svg class="hero-bolt" viewBox="0 0 400 600"><path d="M251 19 64 330h140l-60 251L360 228H216z"/></svg>
-    <div class="shard shard-a"></div><div class="shard shard-b"></div><div class="grain"></div>
-  </div>
-  <header class="topbar">
-    <a class="brand" href="#inicio" aria-label="Lightning, inicio"><svg viewBox="0 0 32 40" aria-hidden="true"><path d="M19 0 0 23h13L8 40l24-27H18z"/></svg><span>LIGHTNING</span></a>
-    <div class="top-caption">SOFTWARE <span>×</span> IoT <span> / </span> PORTFOLIO</div>
-    <button class="sound" id="sound" aria-pressed="false" aria-label="Activar sonido de navegación">SONIDO <span>OFF</span></button>
-  </header>
-  <main>
-    <section id="home" class="home" aria-label="Inicio">
-      <div class="home-kicker">CONECTAR. CONSTRUIR. CREAR.</div>
-      <nav id="menu" class="main-menu" aria-label="Menú principal">
-        <button data-view="proyectos" class="menu-item selected" aria-describedby="menu-description"><span>PROYECTOS</span></button>
-        <button data-view="tecnologia" class="menu-item"><span>TECNOLOGÍA</span></button>
-        <button data-view="sobre" class="menu-item"><span>SOBRE MÍ</span></button>
-        <button data-view="contacto" class="menu-item"><span>CONECTEMOS</span></button>
-      </nav>
-      <div class="home-note"><p class="eyebrow">UNA IDEA. MUCHAS CONEXIONES.</p><p id="menu-description" aria-live="polite">Del sensor a la pantalla.<br>Explora lo que estoy construyendo.</p></div>
-      <div class="identity"><span>LIGHTNING</span><p>Integración de hardware y software</p></div>
-    </section>
-    <section id="panel" class="panel" hidden tabindex="-1" aria-labelledby="panel-title">
-      <div class="panel-top"><div class="panel-heading"><span class="eyebrow" id="panel-kicker">MI TRABAJO</span><h1 id="panel-title">PROYECTOS</h1></div><button id="back" class="back"><kbd>ESC</kbd> Volver</button></div>
-      <div id="panel-content"></div>
-    </section>
-  </main>
-  <footer class="hud"><div class="availability">Abierto a oportunidades <span> / </span> Lima, Perú</div><div class="key-guide"><span><kbd>↑ ↓</kbd> Elegir</span><span><kbd>ENTER</kbd> Abrir</span><span><kbd>ESC</kbd> Volver</span></div><button id="motion" class="motion" aria-pressed="false">Pausar movimiento</button></footer>
-  <noscript><div class="no-script">Soy Lightning. <a href="https://github.com/LightningMat">Visita mi GitHub para ver mis proyectos.</a> Activa JavaScript para usar el menú interactivo.</div></noscript>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#001233"><title>Lightning | Persona 3 Reload</title><link rel="canonical" href="https://lightningmat.github.io/Lightning-Persona3/"><meta http-equiv="refresh" content="2;url=https://lightningmat.github.io/Lightning-Persona3/"><script>
+const target=new URL('https://lightningmat.github.io/Lightning-Persona3/');
+const sections={'#proyectos':'project','#tecnologia':'skills','#sobre':'about','#contacto':'contact'};
+const page=new URLSearchParams(location.search).get('page')||sections[location.hash];
+if(page)target.searchParams.set('page',page);
+location.replace(target.href);
+</script><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#001233;color:#fff;font:18px system-ui}a{color:#7de6fd}</style></head><body><p><a href="https://lightningmat.github.io/Lightning-Persona3/">Abrir el portafolio Persona 3 de Lightning</a></p></body></html>
