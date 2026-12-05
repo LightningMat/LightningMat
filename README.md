@@ -15,10 +15,28 @@ Hardware, software y curiosidad. Este espacio reúne prototipos de IoT, aplicaci
 | **[ManglarLab](https://github.com/LightningMat/Grupo6_FDD)** | ESP32, sensores y panel web. Integración de hardware y software. |
 | **[Proyecto Integrador](https://github.com/Marco404-Dev/PI_Equipo_09)** | Arquitectura, documentación y evidencias de YakuToring. |
 
-<details><summary><strong>Herramientas detrás de los proyectos</strong></summary>
+<details><summary><strong>Herramientas, laboratorios y aprendizaje</strong></summary>
 
-ESP32 · Arduino/C++ · Wi-Fi · LoRa · HTML/CSS · JavaScript · React · Next.js · Node.js · Python · CatBoost · SQLite · JSON
+| Área | Tecnologías y práctica |
+|---|---|
+| Web | HTML · CSS · JavaScript · React · Next.js · Node.js · Express · APIs · JSON |
+| Sistemas | Windows · Linux · soporte de hardware y software · Git · GitHub · Docker |
+| Redes | TCP/IP · IPv4 · VLAN · DHCP · switching y routing básico · Cisco Packet Tracer · GNS3 |
+| Nube | AWS · Oracle Cloud · AWS Skill Builder · Google Cloud Platform en formación |
+| Datos | Python y C++ básicos · SQL · SQLite · CatBoost en proyectos |
+| IoT | ESP32 · Arduino/C++ · sensores · Wi-Fi · LoRa · comunicación serial |
+| En curso | CCNA · Google Cloud Platform |
 
-Proyectos colaborativos: cada repositorio documenta su alcance y sus aportes.
+Proyectos colaborativos y laboratorios: cada repositorio documenta su alcance y sus aportes.
+
+</details>
+
+<details><summary><strong>Certificaciones</strong></summary>
+
+- Oracle Cloud Infrastructure Certified Foundations Associate
+- Oracle Multicloud Certified Foundations Associate
+- Oracle Cloud Infrastructure Certified Architect Associate
+- AWS Certified Cloud Practitioner
+- Scrum Foundation Professional Certificate
 
 </details>
